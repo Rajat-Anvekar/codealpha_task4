@@ -1,61 +1,60 @@
 # codealpha_task4
-CodeAlpha Task 4 – Basic Chatbot
+CodeAlpha Python Programming Internship
 
-📌 Project Overview
+Task 4: Basic Rule-Based Chatbot
 
-This project is a simple rule-based chatbot developed using Python as part of my CodeAlpha Python Programming Internship.
+Project Description
 
-The chatbot interacts with users and provides predefined responses to common messages.
+This project is a basic rule-based chatbot developed using Python. It interacts with users through predefined responses based on their messages.
 
-🎯 Features
+Features
 
-- Greets users with a welcome message.
-- Responds to "Hello".
-- Answers "How are you?"
-- Introduces itself.
-- Responds to "Thank you".
-- Responds to "Good morning".
-- Provides basic help.
-- Exits when the user types "bye".
-- Handles unknown messages.
+- Greets the user.
+- Responds to predefined messages.
+- Recognizes simple questions.
+- Provides a goodbye message.
+- Continues the conversation until the user types "bye".
 
-🛠️ Technologies Used
+Technologies Used
 
-- Python
-- Visual Studio Code
+- Python 3
 
-🧠 Python Concepts Used
+Concepts Used
 
 - Functions
-- While loops
+- While loop
 - If-elif-else statements
+- User input and output
 - String methods
-- Input and Output
-- Break statement
 
-▶️ How to Run
+How to Run
 
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the project in VS Code.
-4. Run "basic_chatbot.py".
-5. Enter messages in the terminal.
-6. Type "bye" to exit the chatbot.
+1. Install Python 3.
+2. Download "Basic_Rule_Based_Chatbot.py".
+3. Open a terminal in the project folder.
+4. Run:
 
-📂 Project File
+python Basic_Rule_Based_Chatbot.py
 
-"basic_chatbot.py"
+Example Interaction
 
-🎓 Internship Details
+Chatbot: Hello! How can I help you?
+You: hello
+Chatbot: Hi!
+You: how are you
+Chatbot: I'm fine, thanks!
+You: bye
+Chatbot: Goodbye!
+
+File Structure
+
+CodeAlpha_Task4_BasicChatbot/
+│
+├── Basic_Rule_Based_Chatbot.py
+└── README.md
+
+Internship Details
 
 - Organization: CodeAlpha
 - Domain: Python Programming
-- Task: Task 4 – Basic Chatbot
-
-👨‍💻 Author
-
-Python Programming Intern
-
-🙏 Acknowledgement
-
-Thanks to CodeAlpha for providing this internship opportunity to improve my Python programming, logical thinking, and problem-solving skills.
+- Task: Task 4 – Basic Rule-Based Chatbot
